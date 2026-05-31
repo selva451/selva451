@@ -75,8 +75,8 @@
 
 ### 📊 Sales Analytics Dashboard
 > Django-based sales dashboard with **profit/loss analysis**, **category breakdown**, and **AI-powered 6-month prediction** using Linear Regression.
-- 🔧 Tech: Python, Django, Pandas, Plotly
-- 🔗 [View Project](https://github.com/selva451/sales-analytics-dashboard)
+- 🔧 Tech: Python, Django
+- - 🔗 [View Project](https://github.com/selva451/sales-data-analysis)
 
 ### 🎥 Global YouTube Statistics Analysis
 > Analyzed YouTube dataset to identify engagement trends and visualized insights.
